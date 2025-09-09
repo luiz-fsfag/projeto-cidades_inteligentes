@@ -1,0 +1,24 @@
+body {
+    background: bisque;
+}
+
+pre {
+    border: 2px solid rgb(134, 134, 134);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    border: 1px solid rgb(255, 147, 108);
+    outline: none;
+    background: chocolate;
+    text-decoration: none;
+    border-radius: 12px;
+    display:flex;
+    align-items: center;
+    justify-items: center;
+    height: 25px;
+    width: 220px;
+}
